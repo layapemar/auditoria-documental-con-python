@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# Datos con nombres y documentos de contratistas: no se versionan
+data/
+
+/data/
+/resultados/
+/resultados_reconocimiento/
+*.csv
+*.tsv
+*.xlsx
+*.pdf
+*.docx
+*.zip
+*.rar
+*.7z
+*.png
+*.jpeg
+*.jpg
+*.jfif
+*.heic
+*.onnx
+*.sqlite*
+*.db
+*.env
+*.log

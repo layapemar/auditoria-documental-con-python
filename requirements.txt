@@ -1,0 +1,7 @@
+# Probado con Python 3.12
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1
+ipykernel
+nbformat
+nbclient
